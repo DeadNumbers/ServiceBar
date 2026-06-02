@@ -17,7 +17,7 @@ A native macOS menu bar app for managing **Homebrew services** — start, stop, 
 
 ## Screenshots
 
-[ServiceBar Screenshot](screenshots/screenshot.png)
+![alt](screenshots/screenshot.png)
 
 ## Requirements
 
